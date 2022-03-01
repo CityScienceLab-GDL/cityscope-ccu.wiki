@@ -12,3 +12,6 @@
 * Education
 * Health
 * Culture
+
+## Architecture
+![image](https://user-images.githubusercontent.com/19692636/156209865-259da672-1714-4d5b-afb6-a034fc0e79a2.png)
