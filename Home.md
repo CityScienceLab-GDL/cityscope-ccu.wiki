@@ -1,4 +1,4 @@
-# CityScope@Guadalajra
+# CityScope@Guadalajara
 Welcome to the repository for the CityScope@Guadalajara project. This implementation of the cityscope addresses multiple variables related to urban perfomance of the University Cultural Center in Guadalajara, Mexico.
 
 ![image](https://user-images.githubusercontent.com/19692636/156208946-a807d14a-a353-4e02-ba2e-81b29612aef9.png)
